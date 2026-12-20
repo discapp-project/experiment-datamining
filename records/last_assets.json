@@ -305,11 +305,11 @@
       "/assets/999272.efbb7b8180f1b7b1.js",
       "/assets/99965.9aabd23d0f71f9f6.js",
       "/assets/999699.8abf62f1436a06f1.js",
-      "/assets/fast-connect.1de9b8731b90f7a5.js",
+      "/assets/fast-connect.c1e090b728b27511.js",
       "/assets/libdiscore-wasm-fetch.bc69c9e0d6940d84.js",
-      "/assets/sentry.bbebd8787584eac8.js",
+      "/assets/sentry.880e750ef0e3b13d.js",
       "/assets/vnd-emoji.04f310dee769e320.js",
-      "/assets/web.2f6a7d91f337a6b1.js"
+      "/assets/web.8bc2c17276b7059e.js"
     ],
     "discoveredAssets": [
       "/assets/00167feab2c95bf5.js",
@@ -479,7 +479,6 @@
       "/assets/09bbcbe7cfc6b984.js",
       "/assets/09c49491bd981264.js",
       "/assets/09c6b2017078dd7d.js",
-      "/assets/09d639f406cd3b26.js",
       "/assets/09f03d20f0c67de1.js",
       "/assets/0a087f0688ff1ca7.js",
       "/assets/0a1c5a968954a5d0.js",
@@ -1648,7 +1647,6 @@
       "/assets/3fb3614743d06a62.js",
       "/assets/3fc0770300bc66f7.js",
       "/assets/3fdc4d36052ae56a.js",
-      "/assets/3fdce725f0989b44.js",
       "/assets/3fdec74c12a542f8.js",
       "/assets/3fe884368909ffd4.js",
       "/assets/3ff0af7259db8412.js",
@@ -1740,6 +1738,7 @@
       "/assets/437965.abc6044c9e0c67d0.js",
       "/assets/43853.b7310588d0b44aef.js",
       "/assets/438ce0f955d13f37.js",
+      "/assets/438df48657db493c.js",
       "/assets/439659f5f00fac26.js",
       "/assets/43be59c341e2f95c.js",
       "/assets/43bf3f590e8a2d53.js",
@@ -1900,7 +1899,6 @@
       "/assets/495fd20440ff26f8.js",
       "/assets/49711f1a3193646a.js",
       "/assets/49724820a96e76a1.js",
-      "/assets/4979c28af081c2e7.js",
       "/assets/498129d02db4398b.js",
       "/assets/499638.b8b1861dadb3177c.js",
       "/assets/4998c91258a38991.js",
@@ -2324,6 +2322,7 @@
       "/assets/5c22a9b24293343c.js",
       "/assets/5c22de9c1f76276a.js",
       "/assets/5c270c84f48d14d0.js",
+      "/assets/5c615711bd054cc8.js",
       "/assets/5c647f4fae87e13c.js",
       "/assets/5c94dbb1ea9f68a1.js",
       "/assets/5c9c64fb6604cbe0.js",
@@ -2767,6 +2766,7 @@
       "/assets/713e021e1632af7b.js",
       "/assets/714144.62e00dbbaacda763.js",
       "/assets/714d0bb3687679da.js",
+      "/assets/7151190edbce7b77.js",
       "/assets/715170.3677c077ac7592fc.js",
       "/assets/715efb929b100ca1.js",
       "/assets/71619f73a3f01e79.js",
@@ -2776,7 +2776,6 @@
       "/assets/71930.6442679bb0cf1b10.js",
       "/assets/71a8e90cd031d9d7.js",
       "/assets/71b9d10100a5f1ee.js",
-      "/assets/71cb08426c585daf.js",
       "/assets/71dc2488b31dbeca.js",
       "/assets/71e8af3e729cc7d0.js",
       "/assets/71edbb05c6a393e6.js",
@@ -2984,6 +2983,7 @@
       "/assets/7b35b605c2bdbfc3.js",
       "/assets/7b442e44bab6a3d9.js",
       "/assets/7b448d1e27df1723.js",
+      "/assets/7b4ecfc2fc764908.js",
       "/assets/7b51afae409061ef.js",
       "/assets/7b51dded24b48348.js",
       "/assets/7b5f3a5247407cf6.js",
@@ -3135,6 +3135,7 @@
       "/assets/828f098bcfd6e1ee.js",
       "/assets/829128c8211486dc.js",
       "/assets/82937.f4e920211e1b18cf.js",
+      "/assets/8296b5df70c750d7.js",
       "/assets/82a4bd4d724ec6fd.js",
       "/assets/82c0752eb39c21e0.js",
       "/assets/82c3f4f0859526bd.js",
@@ -3194,7 +3195,6 @@
       "/assets/855fa264c6a0bd43.js",
       "/assets/8565959e917dcfe8.js",
       "/assets/857871.007e107f98251db2.js",
-      "/assets/858d7dc3194fd02e.js",
       "/assets/859466be54557c81.js",
       "/assets/859e484f238efa53.js",
       "/assets/85a903ae11b38104.js",
@@ -3709,7 +3709,6 @@
       "/assets/9cf5a901ae61eaac.js",
       "/assets/9cf6dd0d467f434d.js",
       "/assets/9d02effe4a297f50.js",
-      "/assets/9d0fd10e5c86f8e4.js",
       "/assets/9d27ed25c57b7e1a.js",
       "/assets/9d34ec5337aaceb8.js",
       "/assets/9d3b1f28ddcfaefa.js",
@@ -4228,6 +4227,7 @@
       "/assets/bc25d8633605b668.js",
       "/assets/bc6ff69384d71352.js",
       "/assets/bc7a4af9a08342d1.js",
+      "/assets/bc8161bc8505fd40.js",
       "/assets/bc9e3f5c9ca60b3c.js",
       "/assets/bca7c053c3735b85.js",
       "/assets/bcb1e44b6f605703.js",
@@ -4296,7 +4296,6 @@
       "/assets/bfa3bcf23b14fbce.js",
       "/assets/bfb3788e4ae5b5c5.js",
       "/assets/bfbdf84484484b05.js",
-      "/assets/bfead2d945bb66c5.js",
       "/assets/bffedb5df25f3eb1.js",
       "/assets/c006856f7c05da6a.js",
       "/assets/c00b0f85a48f801b.js",
@@ -5232,6 +5231,7 @@
       "/assets/f1cedbccdb3b225e.js",
       "/assets/f1fc3530acdef5b5.js",
       "/assets/f204f4f931dd5953.js",
+      "/assets/f22fbfab4c47402f.js",
       "/assets/f231b6df3ac1733c.js",
       "/assets/f235209d3b43ab95.js",
       "/assets/f24c49fbb3b55ad4.js",
@@ -5395,7 +5395,7 @@
       "/assets/fad66b7efac05685.js",
       "/assets/fae7207a8a0ffee4.js",
       "/assets/faf7360cfb42eb19.js",
-      "/assets/fast-connect.1de9b8731b90f7a5.js",
+      "/assets/fast-connect.c1e090b728b27511.js",
       "/assets/fb2dd5d5ad7cabed.js",
       "/assets/fb3f9ceb41584887.js",
       "/assets/fb5e43a795d8d8c2.js",
@@ -5481,11 +5481,11 @@
       "/assets/ffcfc6eeea9be90a.js",
       "/assets/ffeb1bd4dc94e2d8.js",
       "/assets/libdiscore-wasm-fetch.bc69c9e0d6940d84.js",
-      "/assets/sentry.bbebd8787584eac8.js",
+      "/assets/sentry.880e750ef0e3b13d.js",
       "/assets/vnd-emoji.04f310dee769e320.js",
-      "/assets/web.2f6a7d91f337a6b1.js"
+      "/assets/web.8bc2c17276b7059e.js"
     ],
-    "lastFullScanAt": "2026-12-20T04:52:47.533Z"
+    "lastFullScanAt": "2026-12-20T10:29:00.522Z"
   },
   "production": {
     "entryAssets": [
@@ -10915,6 +10915,6 @@
       "/assets/vnd-emoji.04f310dee769e320.js",
       "/assets/web.e0c8523067f57eee.js"
     ],
-    "lastFullScanAt": "2026-12-19T21:48:09.373Z"
+    "lastFullScanAt": "2026-12-20T10:29:09.027Z"
   }
 }
