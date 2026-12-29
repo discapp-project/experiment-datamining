@@ -1,34 +1,5 @@
 [
   {
-    "scannedAt": "2026-12-28T02:30:31.433Z",
-    "durationMs": 167,
-    "activeExperimentCount": 402,
-    "newExperimentCount": 0,
-    "removedExperimentCount": 0,
-    "hosts": {
-      "canary": {
-        "skipped": true,
-        "reason": "entry assets unchanged",
-        "experimentCount": 397,
-        "entryAssetCount": 310,
-        "discoveredAssetCount": 5254,
-        "scannedAssetCount": 0,
-        "failedAssetCount": 0,
-        "elapsedMs": 166
-      },
-      "production": {
-        "skipped": true,
-        "reason": "entry assets unchanged",
-        "experimentCount": 396,
-        "entryAssetCount": 312,
-        "discoveredAssetCount": 5115,
-        "scannedAssetCount": 0,
-        "failedAssetCount": 0,
-        "elapsedMs": 121
-      }
-    }
-  },
-  {
     "scannedAt": "2026-12-28T02:45:37.594Z",
     "durationMs": 106,
     "activeExperimentCount": 402,
@@ -3476,6 +3447,35 @@
         "scannedAssetCount": 0,
         "failedAssetCount": 0,
         "elapsedMs": 86
+      }
+    }
+  },
+  {
+    "scannedAt": "2026-12-29T07:47:24.722Z",
+    "durationMs": 116656,
+    "activeExperimentCount": 403,
+    "newExperimentCount": 0,
+    "removedExperimentCount": 0,
+    "hosts": {
+      "canary": {
+        "skipped": false,
+        "reason": "entry assets changed",
+        "experimentCount": 398,
+        "entryAssetCount": 310,
+        "discoveredAssetCount": 5273,
+        "scannedAssetCount": 5262,
+        "failedAssetCount": 0,
+        "elapsedMs": 107835
+      },
+      "production": {
+        "skipped": true,
+        "reason": "entry assets unchanged",
+        "experimentCount": 396,
+        "entryAssetCount": 312,
+        "discoveredAssetCount": 5115,
+        "scannedAssetCount": 0,
+        "failedAssetCount": 0,
+        "elapsedMs": 114
       }
     }
   }
